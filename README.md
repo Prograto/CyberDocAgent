@@ -102,28 +102,34 @@ GROQ_API_KEY=your_groq_api_key
 
 Run the ETL pipeline to extract and index the PDF.
 
+### Go To etl folder
+
+```
+cd etl
+```
+
 ### Step 1: Extract text
 
 ```
-python etl/extract_text.py
+python extract_text.py
 ```
 
 ### Step 2: Extract tables
 
 ```
-python etl/extract_tables.py
+python extract_tables.py
 ```
 
 ### Step 3: Create document chunks
 
 ```
-python etl/chunk_docs.py
+python chunk_docs.py
 ```
 
 ### Step 4: Build FAISS vector database
 
 ```
-python etl/build_vector_db.py
+python build_vector_db.py
 ```
 
 ---
