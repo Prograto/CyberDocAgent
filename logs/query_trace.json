@@ -1,0 +1,35 @@
+[
+    {
+        "step": "query_received",
+        "question": "What is the total number of jobs reported?"
+    },
+    {
+        "step": "query_classification",
+        "type": "verification"
+    },
+    {
+        "step": "retrieval_complete",
+        "page": 17
+    },
+    {
+        "step": "numbers_extracted",
+        "numbers": [
+            4,
+            6,
+            4,
+            3,
+            489,
+            7351,
+            489,
+            65
+        ]
+    },
+    {
+        "step": "value_selected",
+        "metric": "Total Jobs Reported",
+        "value": "7,351"
+    },
+    {
+        "step": "answer_generated"
+    }
+]
